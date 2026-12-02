@@ -1,28 +1,90 @@
-## Hi, I'm Arturo 👋
+# Hi, I'm Arturo 👋
 
-I have decided to take a professional turn, get away from my path in fine arts and animation, to dedicate myself professionally to something that I have always liked, technology and software development.  
-I am currently studying Web Application Development, training to give the best of myself in this sector.
+### IT Operations | ServiceNow CSA & CAD | Application Development | Linux
 
-## 💻 Tech Stack
+I'm an IT professional with a background in **Web Application Development**, currently working in **IT Operations and enterprise infrastructure at Kyndryl**.
 
-![Java](https://img.shields.io/badge/-Java-e35c1e?style=for-the-badge&logo=oracle&logoColor=white&logoSize=auto)
-![Netbeans](https://img.shields.io/badge/-Netbeans-%231B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white&logoSize=auto)
-<br>
-![Javascript](https://img.shields.io/badge/-Javascript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&logoSize=auto)
-![Node.js](https://img.shields.io/badge/-Node.js-%235FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white&logoSize=auto)
-<br>
-![Laravel](https://img.shields.io/badge/-Laravel-%23FF2D20?style=for-the-badge&logo=laravel&logoColor=white&logoSize=auto)
-![Wordpress](https://img.shields.io/badge/-Wordpress-%2321759B?style=for-the-badge&logo=wordpress&logoColor=white&logoSize=auto)
-<br>
-![HTML5](https://img.shields.io/badge/-HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white&logoSize=auto)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white&logoSize=auto)
-<br>
-![MySQL](https://img.shields.io/badge/-MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![phpMyAdmin](https://img.shields.io/badge/-phpMyAdmin-%236C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white&logoSize=auto)
-![MongoDB](https://img.shields.io/badge/-MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white&logoSize=auto)
-<br>
-![Vagrant](https://img.shields.io/badge/-Vagrant-%231868F2?style=for-the-badge&logo=vagrant&logoColor=white&logoSize=auto)
-![Docker](https://img.shields.io/badge/-Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white&logoSize=auto)
-<br>
-![Adobe](https://img.shields.io/badge/-Adobe-%23FF0000?style=for-the-badge&logo=adobe&logoColor=white&logoSize=auto)
-![Affinity](https://img.shields.io/badge/-Affinity-%23222324?style=for-the-badge&logo=affinity&logoColor=white&logoSize=auto)
+My professional experience is focused on **Linux and Windows systems, VMware virtualized environments, system administration, incident management, and enterprise IT operations**. Alongside infrastructure, I'm developing my career around **ServiceNow development, automation, integrations, and application development**.
+
+I enjoy working at the intersection of **development and systems**, understanding not only how applications are built, but also the infrastructure and platforms that support them.
+
+## 🛠️ Tech Stack
+
+### ServiceNow
+- ServiceNow Development
+- Now Platform
+- Flow Designer
+- Integration Hub
+- Automated Test Framework (ATF)
+- Client-Side & Server-Side Scripting
+- Application Security
+
+### Systems & Infrastructure
+- Linux / Red Hat Enterprise Linux
+- Windows Server
+- VMware vSphere / vCenter
+- System Administration
+- IT Operations
+- Incident Management
+
+### Development
+- JavaScript
+- TypeScript
+- Python
+- Java
+- SQL / MySQL
+- Node.js
+- HTML5 / CSS
+- Laravel
+
+### Cloud, Containers & AI
+- Microsoft Azure
+- AWS
+- Docker
+- Kubernetes / OpenShift
+- Generative AI
+- Large Language Models (LLMs)
+- Prompt Engineering
+- LLMOps
+
+## 🎓 Certifications
+
+### ServiceNow
+- **Certified Application Developer (CAD)**
+- **Certified System Administrator (CSA)**
+- Micro-Certification – Flow Designer
+- Micro-Certification – Integration Hub
+- Micro-Certification – Automated Test Framework
+- Micro-Certification – UI Builder
+- Micro-Certification – Service Portal
+- Delivery Accreditation – AI Agents
+- Delivery Accreditation – Now Assist for Creator Implementation
+- Delivery Accreditation – Employee Center
+
+### Microsoft
+- **Microsoft Certified: Azure Fundamentals (AZ-900)**
+- **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**
+
+### Red Hat
+- Red Hat System Administration I (RH124)
+- Red Hat System Administration II (RH134)
+
+### AWS
+- AWS Partner Technical Accreditation
+- AWS Partner Security Essentials
+- AWS Partner Migration Essentials
+- AWS Partner Digital Sovereignty Essentials
+- AWS Partner Managed Services Provider Essentials
+
+## 🚀 What I'm focusing on
+
+I'm currently focused on strengthening my skills in:
+
+- **ServiceNow application development**
+- **Workflow automation and integrations**
+- **JavaScript and ServiceNow scripting**
+- **Linux and system administration**
+- **Generative AI and AI-enabled applications**
+- Bridging **development, infrastructure, and automation**
+
+My goal is to build practical solutions that combine my development background with my experience in IT operations and enterprise infrastructure.
